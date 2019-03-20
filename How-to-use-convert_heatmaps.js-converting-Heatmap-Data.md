@@ -1,4 +1,4 @@
-`convert_heatmaps.js` is a Node.js tool, which is designed to convert Quip2.0's heatmap to Quip3.0's heatmap.
+[`convert_heatmaps.js`](https://github.com/camicroscope/Distro/blob/master/migrate/convert_heatmaps.js) is a Node.js tool, which is designed to convert Quip2.0's heatmap to Quip3.0's heatmap.
 
 ### How to use it?
 
