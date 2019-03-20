@@ -3,10 +3,10 @@
 ### How to use it?
 
 **prerequisite:** Node.js -- [How to install Node.js](https://nodejs.org/en/download/)
-
-**step 1:** create a new folder with two subfolders(input and output).<br>
-**step 2:** put Quip2.0's heatmap JSON files into `./input` folder.<br>
-**step 3:** open command-line/terminal. go to the new folder that you created. run `node convert_heatmaps.js`.
+**step 1:** Download [`convert_heatmaps.js`](https://github.com/camicroscope/Distro/blob/master/migrate/convert_heatmaps.js).<br>
+**step 2:** Create a new folder with two subfolders(input and output).<br>
+**step 3:** Put Quip2.0's heatmap JSON files into `./input` folder.<br>
+**step 4:** Open command-line/terminal. go to the new folder that you created. run `node convert_heatmaps.js`.
 
 ### File Structure:
 **.**<br>
