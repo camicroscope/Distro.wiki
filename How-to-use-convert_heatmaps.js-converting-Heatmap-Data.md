@@ -13,3 +13,6 @@
 **├&nbsp;input** # Quip2.0's heatmap JSON files<br>
 **├&nbsp;output** # convert result - quip3.0's heatmap JSON files<br>
 **└&nbsp;covert_heatmap.js** # converter program
+
+### CAUTION
+For converting the numerous heatmap JSON files, increasing the memory limit use command `--max-old-space-size= 4096` (increase to 4GB). It can be avoid the memory limit issue - `FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory`.
