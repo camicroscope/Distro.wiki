@@ -10,6 +10,6 @@
 
 ### File Structure:
 *.*<br>
-*├&nbsp;input* <span color='blue'>Quip2.0's heatmap JSON files</span><br>
-*├&nbsp;output* <span color='blue'>convert result - quip3.0's heatmap JSON files</span><br>
-*└&nbsp;covert_heatmap.js* <span color='blue'>converter program</span>
+*├&nbsp;input* # Quip2.0's heatmap JSON files<br>
+*├&nbsp;output* # convert result - quip3.0's heatmap JSON files<br>
+*└&nbsp;covert_heatmap.js* # converter program
