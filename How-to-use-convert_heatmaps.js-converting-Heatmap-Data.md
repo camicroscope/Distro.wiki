@@ -9,7 +9,7 @@
 **step 3:** open command-line/terminal. go to the new folder that you created. run `node convert_heatmaps.js`.
 
 ### File Structure:
-*.*<br>
-*├&nbsp;input* # Quip2.0's heatmap JSON files<br>
-*├&nbsp;output* # convert result - quip3.0's heatmap JSON files<br>
-*└&nbsp;covert_heatmap.js* # converter program
+**.**<br>
+**├&nbsp;input** # Quip2.0's heatmap JSON files<br>
+**├&nbsp;output** # convert result - quip3.0's heatmap JSON files<br>
+**└&nbsp;covert_heatmap.js** # converter program
