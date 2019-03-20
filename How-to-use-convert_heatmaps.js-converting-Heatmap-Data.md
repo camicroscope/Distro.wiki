@@ -4,12 +4,12 @@
 
 prerequisite: Node.js -- [How to install Node.js](https://nodejs.org/en/download/)
 
-step 1: create a new folder with two subfolders(input and output).
-step 2: put Quip2.0's heatmap JSON files into ./input folder.
-step 3: open command-line/terminal. go to the new folder that you created. run `node convert_heatmaps.js`.
+--step 1:-- create a new folder with two subfolders(input and output).<br>
+--step 2:-- put Quip2.0's heatmap JSON files into `./input` folder.<br>
+--step 3:-- open command-line/terminal. go to the new folder that you created. run `node convert_heatmaps.js`.
 
-File Structure:
-`.
-├── input                # Quip2.0's heatmap JSON files
-├── output               # convert result - quip3.0's heatmap JSON files
+###File Structure:
+`.<br>
+├── input                # Quip2.0's heatmap JSON files<br>
+├── output               # convert result - quip3.0's heatmap JSON files<br>
 └── covert_heatmap.js     # converter program`
