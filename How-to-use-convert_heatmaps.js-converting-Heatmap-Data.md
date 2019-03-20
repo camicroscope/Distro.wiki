@@ -1,0 +1,15 @@
+`convert_heatmaps.js` is a Node.js tool, which is designed to convert Quip2.0's heatmap to Quip3.0's heatmap.
+
+###how to use it?
+
+prerequisite: Node.js -- [How to install Node.js](https://nodejs.org/en/download/)
+
+step 1: create a new folder with two subfolders(input and output).
+step 2: put Quip2.0's heatmap JSON files into ./input folder.
+step 3: open command-line/terminal. go to the new folder that you created. run `node convert_heatmaps.js`.
+
+File Structure:
+`.
+├── input                # Quip2.0's heatmap JSON files
+├── output               # convert result - quip3.0's heatmap JSON files
+└── covert_heatmap.js     # converter program`
