@@ -1,9 +1,9 @@
-[`convert_heatmaps.js`](https://github.com/camicroscope/Distro/blob/master/migrate/convert_heatmaps.js) is a Node.js tool, which is designed to convert Quip2.0's heatmap to Quip3.0's heatmap.
+[`convert_heatmaps.js`](https://github.com/camicroscope/Distro/blob/develop/migrate/convert_heatmaps.js) is a Node.js tool, which is designed to convert Quip2.0's heatmap to Quip3.0's heatmap.
 
 ### How to use it?
 
 **prerequisite:** Node.js -- [How to install Node.js](https://nodejs.org/en/download/)<br>
-**step 1:** Download [`convert_heatmaps.js`](https://github.com/camicroscope/Distro/blob/master/migrate/convert_heatmaps.js).<br>
+**step 1:** Download [`convert_heatmaps.js`](https://github.com/camicroscope/Distro/blob/develop/migrate/convert_heatmaps.js).<br>
 **step 2:** Create a new folder with two subfolders(input and output).<br>
 **step 3:** Put Quip2.0's heatmap JSON files into `./input` folder.<br>
 **step 4:** Open command-line/terminal. go to the new folder that you created. run `node convert_heatmaps.js`.
