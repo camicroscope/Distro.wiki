@@ -25,9 +25,9 @@ The preset label is a hierarchical structure menu. <br>
 }
 ```
 
-**Preset_label**’s configuration fields consist of **no-leaf** node and **leaf** node. The data structures of no-leaf node and leaf node are below:
+**Preset_label**’s configuration fields consist of **non-leaf** node and **leaf** node. The data structures of non-leaf node and leaf node are below:
 
-1. **The form of no-leaf node:** 
+1. **The form of non-leaf node:** 
 ```js
 {
     title: "XXX",
@@ -37,7 +37,7 @@ The preset label is a hierarchical structure menu. <br>
 ```
 **title: (String/Number):** the text will show up.<br>
 **value: (String/Number):** the value can be used for identifying and determination.<br>
-**children(array):** the children nodes for the current node. The children could be no-leaf and leaf node.<br>
+**children(array):** the children nodes for the current node. The children could be non-leaf and leaf node.<br>
 
 2. **The form of leaf node:** 
 ```js 
