@@ -226,6 +226,8 @@ The preset label is a list structure menu. <br>
 			"id" : "031"
 		}
 	],
-	"config_name" : "preset_label"
+	"config_name" : "preset_label",
+	"version" : "1.0.0"
+
 }
 ```
