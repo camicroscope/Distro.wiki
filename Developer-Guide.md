@@ -10,7 +10,7 @@ The backend service has a configurable set of routes (https://github.com/camicro
 
 caMicroscope can be deployed with kubernetes using the `kompose convert` command. Further information on using Kubernetes with a docker compose file can be found on the Kubernetes site (https://kubernetes.io/docs/tasks/configure-pod-container/translate-compose-kubernetes/)
 
-#Models
+# Models
 caMicroscope has a prediction application and a segmentation application built in, which can use machine learning models. A small collection of compatible models can be found in the model repository (https://github.com/camicroscope/tfjs-models).
 (https://www.tensorflow.org/js/tutorials/conversion/import_keras).
 caMicroscope also has an experimental model development workbench for assisting in developing and training machine learning models for use in caMicroscope.
